@@ -6,7 +6,7 @@
 
 **INDEPENDENT AI DEVELOPER / ARCHITECT / CREATIVE TECHNOLOGIST**
 
-<img src="assets/poster-portal-psy-v1.svg" width="100%" alt="Live Worlds: psychedelic orbital vector poster">
+<img src="assets/poster-portal-psy-motion-v2.svg" width="100%" alt="Live Worlds: psychedelic orbital vector poster">
 
 *I build intelligent systems as worlds: with structure, memory, perception and atmosphere.*
 
@@ -24,7 +24,7 @@ Brazil · Open to remote AI and software development opportunities
 
 ### SCENE 01 / LINEA — The architecture of memory
 
-[<img src="assets/poster-linea-psy-v1.svg" width="100%" alt="LINEA: psychedelic vector architecture of memory">](projects/linea.md)
+[<img src="assets/poster-linea-psy-motion-v2.svg" width="100%" alt="LINEA: psychedelic vector architecture of memory">](projects/linea.md)
 
 **Project continuity intelligence**
 
@@ -42,7 +42,7 @@ A local-first application that preserves architectural project decisions, ration
 
 ### SCENE 02 / LAB-IA — The birth of intelligence
 
-[<img src="assets/poster-lab-ia-psy-v1.svg" width="100%" alt="LAB-IA: psychedelic vector neural structures">](projects/lab-ia.md)
+[<img src="assets/poster-lab-ia-psy-motion-v2.svg" width="100%" alt="LAB-IA: psychedelic vector neural structures">](projects/lab-ia.md)
 
 **Independent AI research**
 
@@ -58,7 +58,7 @@ Experiments in domain-specialized language models, including a small Transformer
 
 ### SCENE 03 / RUPTURE WORLD — Beyond the threshold
 
-[<img src="assets/poster-rupture-world-psy-v1.svg" width="100%" alt="Rupture World: psychedelic vector threshold">](projects/rupture-world.md)
+[<img src="assets/poster-rupture-world-psy-motion-v2.svg" width="100%" alt="Rupture World: psychedelic vector threshold">](projects/rupture-world.md)
 
 **A world that is not meant to be solved. It is meant to be experienced.**
 
@@ -74,7 +74,7 @@ An experimental interactive narrative shaped by perception, psychological tensio
 
 ### SCENE 04 / ATELIÊ CAPILAR — Architecture of hair
 
-[<img src="assets/poster-atelie-capilar-psy-v1.svg" width="100%" alt="Ateliê Capilar: psychedelic vector flowing hair fibers">](projects/atelie-capilar.md)
+[<img src="assets/poster-atelie-capilar-psy-motion-v2.svg" width="100%" alt="Ateliê Capilar: psychedelic vector flowing hair fibers">](projects/atelie-capilar.md)
 
 What if hair were approached as an architectural design object? Experimental investigation of matter, geometry, color and perception through procedural prototyping and AI-assisted development.
 
@@ -88,7 +88,7 @@ What if hair were approached as an architectural design object? Experimental inv
 
 ### SCENE 05 / ÍRIS — The machinery of perception
 
-[<img src="assets/poster-iris-psy-v1.svg" width="100%" alt="ÍRIS: psychedelic vector optical portal">](projects/iris.md)
+[<img src="assets/poster-iris-psy-motion-v2.svg" width="100%" alt="ÍRIS: psychedelic vector optical portal">](projects/iris.md)
 
 Multimodal specialist assistance and structured records. Exploring the intersection of perception, interface logic and specialized knowledge.
 
@@ -102,7 +102,7 @@ Multimodal specialist assistance and structured records. Exploring the intersect
 
 [Architecture & web portfolio](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa) · Selected architecture, visual communication and web exploration.
 
-*The vector posters are original procedural artwork. Cinematic scenes in the animated exhibition are AI-generated artistic visualizations, not recorded product demonstrations. Source repositories remain private; these public case studies are not source releases.*
+*The animated vector posters are original procedural artwork. Cinematic scenes in the animated exhibition are AI-generated artistic visualizations, not recorded product demonstrations. Source repositories remain private; these public case studies are not source releases.*
 
 ## 02 / BEHIND THE SCENES · TECHNICAL UNIVERSE
 
