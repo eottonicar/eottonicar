@@ -1,5 +1,7 @@
 ![Eloísa Ottonicar — Architect of Intelligent Systems](assets/banner-neural-portal-v5.svg)
 
+![Neural Portal — animated identity](assets/live-portal.gif)
+
 # Architect of Intelligent Systems
 
 **Independent AI Developer · Applied AI & Machine Learning · Architect**
@@ -14,7 +16,7 @@ I design and build experimental AI applications that turn complex information in
 
 ## 01 / Flagship systems
 
-[![LINEA](assets/linea.svg)](projects/linea.md)
+[![LINEA](assets/live-linea.gif)](projects/linea.md)
 
 ### [LINEA — Project continuity intelligence](projects/linea.md)
 
@@ -25,6 +27,8 @@ A local-first application for preserving architectural project context, decision
 **Engineering focus:** persistent context, domain boundaries, traceable decisions, human control, automated checks and end-to-end test infrastructure.
 
 **Status:** functional MVP; real-world human validation pending.
+
+[![LAB-IA — animated research visualization](assets/live-lab-ia.gif)](projects/lab-ia.md)
 
 ### [LAB-IA — Independent AI research](projects/lab-ia.md)
 
@@ -40,7 +44,7 @@ Experimental research into reusable pipelines for domain-specialized language mo
 
 ## 02 / Computational design
 
-[![ATELIÊ CAPILAR — Architecture of Hair](assets/atelie-capilar.svg)](https://eottonicar.github.io/eottonicar/atelie-capilar.html)
+[![ATELIÊ CAPILAR — Architecture of Hair](assets/live-atelie-capilar.gif)](https://eottonicar.github.io/eottonicar/atelie-capilar.html)
 
 **ATELIÊ CAPILAR / Architecture of Hair** · Experimental software & creative research
 
@@ -49,15 +53,25 @@ What if hair were approached as an architectural design object? An independent i
 [Explore the dedicated project page](https://eottonicar.github.io/eottonicar/atelie-capilar.html) · [Technical case study](projects/atelie-capilar.md) · [Visual portfolio on Behance](https://www.behance.net/gallery/259019933/ATELIE-CAPILAR-Architecture-of-Hair)
 
 
-## 03 / Project index
+## 03 / Other worlds
 
-| [![LINEA](assets/linea.svg)](projects/linea.md) | [![RUPTURE WORLD](assets/rupture-world.svg)](projects/rupture-world.md) |
-| :--- | :--- |
-| **[LINEA](projects/linea.md)** · In development | **[RUPTURE WORLD](projects/rupture-world.md)** · Experimental |
-| Context, persistent memory and decision history. | Agent roles, interaction rules and coordination. |
-| [![ÍRIS](assets/iris.svg)](projects/iris.md) | [![Architecture & web portfolio](assets/architecture.svg)](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa) |
-| **[ÍRIS](projects/iris.md)** · Application prototype | **[Architecture & web portfolio](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa)** · Selected work |
-| Multimodal specialist assistance and structured records. | Architecture, visual communication and web exploration. |
+[![RUPTURE WORLD — animated conceptual portal](assets/live-rupture-world.gif)](projects/rupture-world.md)
+
+### [RUPTURE WORLD](projects/rupture-world.md)
+
+Experimental interactive narrative and psychological world-building in Unity. Early-stage development. The animated portal is conceptual artwork, not gameplay footage.
+
+[![IRIS — animated perception portal](assets/live-iris.gif)](projects/iris.md)
+
+### [ÍRIS](projects/iris.md)
+
+Multimodal specialist assistance and structured records. Application prototype.
+
+[![Architecture & web portfolio](assets/architecture.svg)](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa)
+
+**[Architecture & web portfolio](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa)** · Selected work
+
+The animated project cards are original conceptual visualizations, not recorded product demonstrations.
 
 Project source repositories remain private. These case studies are public summaries, not source releases.
 
