@@ -1,4 +1,4 @@
-![Eloísa Ottonicar — Architect of Intelligent Systems](assets/banner.svg)
+![Eloísa Ottonicar — Architect of Intelligent Systems](assets/banner-cyberpunk-v3.svg)
 
 # Architect of Intelligent Systems
 
