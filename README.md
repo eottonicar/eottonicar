@@ -6,7 +6,7 @@
 
 **INDEPENDENT AI DEVELOPER / ARCHITECT / CREATIVE TECHNOLOGIST**
 
-<img src="assets/live-portal.gif" width="100%" alt="Animated neural portal">
+<img src="assets/poster-portal-psy-v1.svg" width="100%" alt="Live Worlds: psychedelic orbital vector poster">
 
 *I build intelligent systems as worlds: with structure, memory, perception and atmosphere.*
 
@@ -18,13 +18,13 @@ Brazil · Open to remote AI and software development opportunities
 
 ---
 
-## 01 / THE WORLDS
+## 01 / LIVE WORLDS
 
-*Five worlds. One independent creative laboratory. A collection of experiments in intelligence, space and perception.*
+*Five worlds. One independent creative laboratory. A collection of experiments in intelligence, space and perception. [Enter the animated exhibition ↗](https://eottonicar.github.io/eottonicar/live.html)*
 
 ### SCENE 01 / LINEA — The architecture of memory
 
-[<img src="assets/linea-architecture-of-memory-web.gif" width="100%" alt="LINEA cinematic concept: floating architectural blueprints">](projects/linea.md)
+[<img src="assets/poster-linea-psy-v1.svg" width="100%" alt="LINEA: psychedelic vector architecture of memory">](projects/linea.md)
 
 **Project continuity intelligence**
 
@@ -34,12 +34,7 @@ A local-first application that preserves architectural project decisions, ration
 
 **Status:** MVP; human validation pending.
 
-<details>
-<summary>Alternate scene / Labyrinth vs. Elevator</summary>
-
-<img src="assets/cinematic-labyrinth.gif" width="100%" alt="LINEA alternate cinematic concept, Labyrinth versus Elevator">
-
-</details>
+[Watch the cinematic scenes ↗](https://eottonicar.github.io/eottonicar/live.html#linea)
 
 [Technical case study](projects/linea.md) · [Explore the cinematic gallery](https://eottonicar.github.io/eottonicar/live.html#linea)
 
@@ -47,7 +42,7 @@ A local-first application that preserves architectural project decisions, ration
 
 ### SCENE 02 / LAB-IA — The birth of intelligence
 
-[<img src="assets/cinematic-lab-ia.gif" width="100%" alt="LAB-IA cinematic concept: neural structures">](projects/lab-ia.md)
+[<img src="assets/poster-lab-ia-psy-v1.svg" width="100%" alt="LAB-IA: psychedelic vector neural structures">](projects/lab-ia.md)
 
 **Independent AI research**
 
@@ -57,13 +52,13 @@ Experiments in domain-specialized language models, including a small Transformer
 
 **Status:** experimental training proof of concept; not a validated professional model.
 
-[Research overview](projects/lab-ia.md) · [Research portfolio](https://eottonicar.github.io/eottonicar/lab-ia.html)
+[Research overview](projects/lab-ia.md) · [Live exhibit ↗](https://eottonicar.github.io/eottonicar/live.html#lab-ia) · [Research portfolio](https://eottonicar.github.io/eottonicar/lab-ia.html)
 
 ---
 
 ### SCENE 03 / RUPTURE WORLD — Beyond the threshold
 
-[<img src="assets/cinematic-rupture.gif" width="100%" alt="Rupture World cinematic concept">](projects/rupture-world.md)
+[<img src="assets/poster-rupture-world-psy-v1.svg" width="100%" alt="Rupture World: psychedelic vector threshold">](projects/rupture-world.md)
 
 **A world that is not meant to be solved. It is meant to be experienced.**
 
@@ -73,13 +68,13 @@ An experimental interactive narrative shaped by perception, psychological tensio
 
 **Status:** early-stage development.
 
-[Enter the world / Project notes](projects/rupture-world.md)
+[Enter the world / Project notes](projects/rupture-world.md) · [Live exhibit ↗](https://eottonicar.github.io/eottonicar/live.html#rupture-world)
 
 ---
 
 ### SCENE 04 / ATELIÊ CAPILAR — Architecture of hair
 
-[<img src="assets/cinematic-atelie.gif" width="100%" alt="Ateliê Capilar cinematic concept: flowing hair fibers">](projects/atelie-capilar.md)
+[<img src="assets/poster-atelie-capilar-psy-v1.svg" width="100%" alt="Ateliê Capilar: psychedelic vector flowing hair fibers">](projects/atelie-capilar.md)
 
 What if hair were approached as an architectural design object? Experimental investigation of matter, geometry, color and perception through procedural prototyping and AI-assisted development.
 
@@ -87,13 +82,13 @@ What if hair were approached as an architectural design object? Experimental inv
 
 **Status:** experimental prototype and design research.
 
-[Project page](https://eottonicar.github.io/eottonicar/atelie-capilar.html) · [Technical case study](projects/atelie-capilar.md) · [Visual portfolio](https://www.behance.net/gallery/259019933/ATELIE-CAPILAR-Architecture-of-Hair)
+[Project page](https://eottonicar.github.io/eottonicar/atelie-capilar.html) · [Live exhibit ↗](https://eottonicar.github.io/eottonicar/live.html#atelie-capilar) · [Technical case study](projects/atelie-capilar.md) · [Visual portfolio](https://www.behance.net/gallery/259019933/ATELIE-CAPILAR-Architecture-of-Hair)
 
 ---
 
 ### SCENE 05 / ÍRIS — The machinery of perception
 
-[<img src="assets/live-iris.gif" width="100%" alt="Animated multimodal perception portal">](projects/iris.md)
+[<img src="assets/poster-iris-psy-v1.svg" width="100%" alt="ÍRIS: psychedelic vector optical portal">](projects/iris.md)
 
 Multimodal specialist assistance and structured records. Exploring the intersection of perception, interface logic and specialized knowledge.
 
@@ -101,13 +96,13 @@ Multimodal specialist assistance and structured records. Exploring the intersect
 
 **Status:** application prototype.
 
-[Project notes](projects/iris.md)
+[Project notes](projects/iris.md) · [Live exhibit ↗](https://eottonicar.github.io/eottonicar/live.html#iris)
 
 ---
 
 [Architecture & web portfolio](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa) · Selected architecture, visual communication and web exploration.
 
-*Cinematic concepts are AI-generated artistic visualizations, not recorded product demonstrations. The ÍRIS and opening animations are original procedural illustrations. Source repositories remain private; these public case studies are not source releases.*
+*The vector posters are original procedural artwork. Cinematic scenes in the animated exhibition are AI-generated artistic visualizations, not recorded product demonstrations. Source repositories remain private; these public case studies are not source releases.*
 
 ## 02 / BEHIND THE SCENES · TECHNICAL UNIVERSE
 
