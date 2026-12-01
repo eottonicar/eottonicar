@@ -1,95 +1,121 @@
-![Eloísa Ottonicar — Architect of Intelligent Systems](assets/banner-neural-portal-v5.svg)
+<div align="center">
 
-![Neural Portal — animated identity](assets/live-portal.gif)
+<img src="assets/banner-neural-portal-v5.svg" width="100%" alt="Eloísa Ottonicar — The Architecture of Intelligence">
 
 # Architect of Intelligent Systems
 
-**Independent AI Developer · Applied AI & Machine Learning · Architect**
+**INDEPENDENT AI DEVELOPER / ARCHITECT / CREATIVE TECHNOLOGIST**
 
-I design and build experimental AI applications that turn complex information into usable systems. My background in architecture informs how I approach software: context, structure, constraints, continuity and human experience.
+<img src="assets/live-portal.gif" width="100%" alt="Animated neural portal">
 
-**Based in Brazil · Open to remote AI and software development opportunities.**
+*I build intelligent systems as worlds: with structure, memory, perception and atmosphere.*
 
-[LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Technical portfolio](https://eottonicar.github.io/eottonicar/) · [Behance](https://www.behance.net/gallery/259076149/Intelligence-Meets-Imagination-AI-Portfolio) · [Português ↓](#sobre-mim)
+Brazil · Open to remote AI and software development opportunities
+
+[LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) / [Live portfolio](https://eottonicar.github.io/eottonicar/live.html) / [Behance](https://www.behance.net/gallery/259076149/Intelligence-Meets-Imagination-AI-Portfolio) / [Português](#sobre-mim)
+
+</div>
 
 ---
 
-## 01 / Flagship systems
+## 01 / LIVE PORTFOLIO
 
-[![LINEA](assets/live-linea.gif)](projects/linea.md)
+*Five worlds. One independent creative laboratory.*
 
-### [LINEA — Project continuity intelligence](projects/linea.md)
+### 01.1 / LINEA — The architecture of memory
 
-**Next.js · TypeScript · SQLite · LLM integration · Automated testing**
+[<img src="assets/live-linea.gif" width="100%" alt="Animated LINEA information flow">](projects/linea.md)
 
-A local-first application for preserving architectural project context, decisions and their rationale. Its MVP implements project lifecycle management, decision history, task tracking, context recovery, a read-only AI assistant, data export and backup mechanisms.
+**Project continuity intelligence**
 
-**Engineering focus:** persistent context, domain boundaries, traceable decisions, human control, automated checks and end-to-end test infrastructure.
+A local-first application that preserves architectural project decisions, rationale, context and next steps. The functional MVP includes project lifecycle management, a read-only AI assistant, data export, backups and automated test infrastructure.
 
-**Status:** functional MVP; real-world human validation pending.
+`Next.js` · `TypeScript` · `SQLite` · `LLM integration` · `Testing`
 
-[![LAB-IA — animated research visualization](assets/live-lab-ia.gif)](projects/lab-ia.md)
+**Status:** MVP; human validation pending.
 
-### [LAB-IA — Independent AI research](projects/lab-ia.md)
+[Technical case study](projects/linea.md) · [Watch cinematic concept](https://eottonicar.github.io/eottonicar/live.html#linea)
 
-**Python · PyTorch · Transformer experiments · Scientific data curation · Evaluation**
+---
 
-Experimental research into reusable pipelines for domain-specialized language models, including a small Transformer trained from randomly initialized weights and scientific corpus curation. The first research domain is hair science.
+### 01.2 / LAB-IA — The birth of intelligence
 
-**Engineering focus:** reproducibility, data provenance, licensing, checkpoint preservation and evaluation design.
+[<img src="assets/live-lab-ia.gif" width="100%" alt="Animated LAB-IA computational matrix">](projects/lab-ia.md)
 
-**Status:** training proof of concept; not a validated professional model.
+**Independent AI research**
 
-[Read the research overview](projects/lab-ia.md)
+Experiments in domain-specialized language models, including a small Transformer trained from randomly initialized weights, scientific corpus curation and evaluation design.
 
-## 02 / Computational design
+`Python` · `PyTorch` · `Transformers` · `Data provenance` · `Evaluation`
 
-[![ATELIÊ CAPILAR — Architecture of Hair](assets/live-atelie-capilar.gif)](https://eottonicar.github.io/eottonicar/atelie-capilar.html)
+**Status:** experimental training proof of concept; not a validated professional model.
 
-**ATELIÊ CAPILAR / Architecture of Hair** · Experimental software & creative research
+[Research overview](projects/lab-ia.md) · [Research portfolio](https://eottonicar.github.io/eottonicar/lab-ia.html)
 
-What if hair were approached as an architectural design object? An independent investigation of matter, form, color and perception, with a procedural geometry prototype and AI-assisted development. I lead the concept, product direction and aesthetic decisions.
+---
 
-[Explore the dedicated project page](https://eottonicar.github.io/eottonicar/atelie-capilar.html) · [Technical case study](projects/atelie-capilar.md) · [Visual portfolio on Behance](https://www.behance.net/gallery/259019933/ATELIE-CAPILAR-Architecture-of-Hair)
+### 01.3 / RUPTURE WORLD — Beyond the threshold
 
+[<img src="assets/live-rupture-world.gif" width="100%" alt="Animated conceptual portal for Rupture World">](projects/rupture-world.md)
 
-## 03 / Other worlds
+**A world that is not meant to be solved. It is meant to be experienced.**
 
-[![RUPTURE WORLD — animated conceptual portal](assets/live-rupture-world.gif)](projects/rupture-world.md)
+An experimental interactive narrative shaped by perception, psychological tension and reactive environments.
 
-### [RUPTURE WORLD](projects/rupture-world.md)
+`Unity` · `Narrative systems` · `Worldbuilding` · `Spatial storytelling`
 
-Experimental interactive narrative and psychological world-building in Unity. Early-stage development. The animated portal is conceptual artwork, not gameplay footage.
+**Status:** early-stage development.
 
-[![IRIS — animated perception portal](assets/live-iris.gif)](projects/iris.md)
+[Enter the world / Project notes](projects/rupture-world.md)
 
-### [ÍRIS](projects/iris.md)
+---
 
-Multimodal specialist assistance and structured records. Application prototype.
+### 01.4 / ATELIÊ CAPILAR — Architecture of hair
 
-[![Architecture & web portfolio](assets/architecture.svg)](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa)
+[<img src="assets/live-atelie-capilar.gif" width="100%" alt="Animated procedural hair geometry">](projects/atelie-capilar.md)
 
-**[Architecture & web portfolio](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa)** · Selected work
+What if hair were approached as an architectural design object? Experimental investigation of matter, geometry, color and perception through procedural prototyping and AI-assisted development.
 
-The animated project cards are original conceptual visualizations, not recorded product demonstrations.
+`Computational design` · `Color science` · `Creative systems`
 
-Project source repositories remain private. These case studies are public summaries, not source releases.
+**Status:** experimental prototype and design research.
 
-[Visit the interactive portfolio](https://eottonicar.github.io/eottonicar/)
+[Project page](https://eottonicar.github.io/eottonicar/atelie-capilar.html) · [Technical case study](projects/atelie-capilar.md) · [Visual portfolio](https://www.behance.net/gallery/259019933/ATELIE-CAPILAR-Architecture-of-Hair)
 
+---
 
-## 04 / Technical focus
+### 01.5 / ÍRIS — The machinery of perception
 
-| Intelligent systems | Product & development | Creative practice |
-| :--- | :--- | :--- |
-| Python, PyTorch, Transformer experiments | React, Vite | Architecture & interiors |
-| Scientific data curation & evaluation research | JavaScript / TypeScript | 3D modeling & visualization |
-| Context & memory | SQLite, API integration | Computational design exploration |
-| Agent interaction design | Git, Vercel | Visual communication |
+[<img src="assets/live-iris.gif" width="100%" alt="Animated multimodal perception portal">](projects/iris.md)
 
-These are technologies and methods explored through hands-on projects, not a claim of equal proficiency in every tool.
+Multimodal specialist assistance and structured records. Exploring the intersection of perception, interface logic and specialized knowledge.
 
-## 05 / How I build
+`Multimodal AI` · `Prototyping` · `Structured records`
+
+**Status:** application prototype.
+
+[Project notes](projects/iris.md)
+
+---
+
+[Architecture & web portfolio](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa) · Selected architecture, visual communication and web exploration.
+
+*Animated cards and cinematic concepts are original conceptual visualizations, not recorded product demonstrations. Source repositories remain private; these public case studies are not source releases.*
+
+## 02 / TECHNICAL UNIVERSE
+
+**AI & research**  
+Python · PyTorch · Transformer experiments · Scientific data curation · Evaluation research · Context and memory · Agent interaction design
+
+**Applications & interfaces**  
+React · Next.js · Vite · TypeScript · JavaScript · SQLite · API integration · Automated testing · Git · Vercel
+
+**Creative systems**  
+Architecture · Interiors · Computational design · 3D visualization · Worldbuilding · Visual communication
+
+*Technologies explored through hands-on projects, not a claim of equal proficiency in every tool.*
+
+## 03 / Inside the lab
 
 I work with complementary AI coding assistants, including Claude and Codex, and use GitHub Copilot for independent review. I retain human direction over research questions, requirements, design decisions and acceptance. I participate in terminal-based experiments and use the implementation process to deepen my technical understanding.
 
@@ -107,11 +133,14 @@ flowchart LR
 
 My priorities are explicit decisions, clear responsibilities, reproducible changes and preservation of project context.
 
-## 06 / Background
+
+## 04 / BACKGROUND & CONTACT
 
 Bachelor's degree in Architecture and Urbanism, Universidade de Marília (UNIMAR), 2021.
 
-Interested in AI applications, agent development, creative technology, digital product development and architectural visualization.
+Interested in AI applications, agent development, creative technology and software development.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Original technical portfolio](https://eottonicar.github.io/eottonicar/)
 
 ---
 
