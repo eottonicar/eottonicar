@@ -1,4 +1,4 @@
-![Eloísa Ottonicar — Architect of Intelligent Systems](assets/banner-cyberpunk-v3.svg)
+![Eloísa Ottonicar — Architect of Intelligent Systems](assets/banner-neural-portal-v4.svg)
 
 # Architect of Intelligent Systems
 
