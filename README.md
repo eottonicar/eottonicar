@@ -18,13 +18,13 @@ Brazil · Open to remote AI and software development opportunities
 
 ---
 
-## 01 / LIVE PORTFOLIO
+## 01 / THE WORLDS
 
-*Five worlds. One independent creative laboratory.*
+*Five worlds. One independent creative laboratory. A collection of experiments in intelligence, space and perception.*
 
-### 01.1 / LINEA — The architecture of memory
+### SCENE 01 / LINEA — The architecture of memory
 
-[<img src="assets/live-linea.gif" width="100%" alt="Animated LINEA information flow">](projects/linea.md)
+[<img src="assets/linea-architecture-of-memory-web.gif" width="100%" alt="LINEA cinematic concept: floating architectural blueprints">](projects/linea.md)
 
 **Project continuity intelligence**
 
@@ -34,13 +34,20 @@ A local-first application that preserves architectural project decisions, ration
 
 **Status:** MVP; human validation pending.
 
-[Technical case study](projects/linea.md) · [Watch cinematic concept](https://eottonicar.github.io/eottonicar/live.html#linea)
+<details>
+<summary>Alternate scene / Labyrinth vs. Elevator</summary>
+
+<img src="assets/cinematic-labyrinth.gif" width="100%" alt="LINEA alternate cinematic concept, Labyrinth versus Elevator">
+
+</details>
+
+[Technical case study](projects/linea.md) · [Explore the cinematic gallery](https://eottonicar.github.io/eottonicar/live.html#linea)
 
 ---
 
-### 01.2 / LAB-IA — The birth of intelligence
+### SCENE 02 / LAB-IA — The birth of intelligence
 
-[<img src="assets/live-lab-ia.gif" width="100%" alt="Animated LAB-IA computational matrix">](projects/lab-ia.md)
+[<img src="assets/cinematic-lab-ia.gif" width="100%" alt="LAB-IA cinematic concept: neural structures">](projects/lab-ia.md)
 
 **Independent AI research**
 
@@ -54,9 +61,9 @@ Experiments in domain-specialized language models, including a small Transformer
 
 ---
 
-### 01.3 / RUPTURE WORLD — Beyond the threshold
+### SCENE 03 / RUPTURE WORLD — Beyond the threshold
 
-[<img src="assets/live-rupture-world.gif" width="100%" alt="Animated conceptual portal for Rupture World">](projects/rupture-world.md)
+[<img src="assets/cinematic-rupture.gif" width="100%" alt="Rupture World cinematic concept">](projects/rupture-world.md)
 
 **A world that is not meant to be solved. It is meant to be experienced.**
 
@@ -70,9 +77,9 @@ An experimental interactive narrative shaped by perception, psychological tensio
 
 ---
 
-### 01.4 / ATELIÊ CAPILAR — Architecture of hair
+### SCENE 04 / ATELIÊ CAPILAR — Architecture of hair
 
-[<img src="assets/live-atelie-capilar.gif" width="100%" alt="Animated procedural hair geometry">](projects/atelie-capilar.md)
+[<img src="assets/cinematic-atelie.gif" width="100%" alt="Ateliê Capilar cinematic concept: flowing hair fibers">](projects/atelie-capilar.md)
 
 What if hair were approached as an architectural design object? Experimental investigation of matter, geometry, color and perception through procedural prototyping and AI-assisted development.
 
@@ -84,7 +91,7 @@ What if hair were approached as an architectural design object? Experimental inv
 
 ---
 
-### 01.5 / ÍRIS — The machinery of perception
+### SCENE 05 / ÍRIS — The machinery of perception
 
 [<img src="assets/live-iris.gif" width="100%" alt="Animated multimodal perception portal">](projects/iris.md)
 
@@ -100,9 +107,9 @@ Multimodal specialist assistance and structured records. Exploring the intersect
 
 [Architecture & web portfolio](https://github.com/eottonicar/eloisa-ottonicar-arquitetura-narrativa) · Selected architecture, visual communication and web exploration.
 
-*Animated cards and cinematic concepts are original conceptual visualizations, not recorded product demonstrations. Source repositories remain private; these public case studies are not source releases.*
+*Cinematic concepts are AI-generated artistic visualizations, not recorded product demonstrations. The ÍRIS and opening animations are original procedural illustrations. Source repositories remain private; these public case studies are not source releases.*
 
-## 02 / TECHNICAL UNIVERSE
+## 02 / BEHIND THE SCENES · TECHNICAL UNIVERSE
 
 **AI & research**  
 Python · PyTorch · Transformer experiments · Scientific data curation · Evaluation research · Context and memory · Agent interaction design
@@ -134,7 +141,7 @@ flowchart LR
 My priorities are explicit decisions, clear responsibilities, reproducible changes and preservation of project context.
 
 
-## 04 / BACKGROUND & CONTACT
+## 04 / END CREDITS · BACKGROUND & CONTACT
 
 Bachelor's degree in Architecture and Urbanism, Universidade de Marília (UNIMAR), 2021.
 
