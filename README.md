@@ -1,26 +1,40 @@
-![Eloísa Ottonicar — Creative Technologist](assets/banner.svg)
+![Eloísa Ottonicar — Architect of Intelligent Systems](assets/banner.svg)
 
-# Intelligence meets imagination.
+# Architect of Intelligent Systems
 
-**Architect · Creative Technologist · Independent AI Developer**
+**Independent AI Developer · Applied AI & Machine Learning · Architect**
 
-I build experimental intelligent systems and digital products at the intersection of architecture, design and artificial intelligence. My current research focuses on domain-specialized language models, scientific data curation, evaluation and AI-assisted software engineering. I bring spatial thinking and product design to technical problems, and develop my programming and machine-learning skills through hands-on experiments.
+I design and build experimental AI applications that turn complex information into usable systems. My background in architecture informs how I approach software: context, structure, constraints, continuity and human experience.
 
-Based in Brazil. Open to professional opportunities and technical collaborations.
+**Based in Brazil · Open to remote AI and software development opportunities.**
 
-[AI & Creative Technology Portfolio (Behance)](https://www.behance.net/gallery/259076149/Intelligence-Meets-Imagination-AI-Portfolio) · [Technical portfolio website](https://eottonicar.github.io/eottonicar/) · [LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Português ↓](#sobre-mim)
+[LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Technical portfolio](https://eottonicar.github.io/eottonicar/) · [Behance](https://www.behance.net/gallery/259076149/Intelligence-Meets-Imagination-AI-Portfolio) · [Português ↓](#sobre-mim)
 
 ---
 
-## 01 / Featured research
+## 01 / Flagship systems
+
+[![LINEA](assets/linea.svg)](projects/linea.md)
+
+### [LINEA — Project continuity intelligence](projects/linea.md)
+
+**Next.js · TypeScript · SQLite · LLM integration · Automated testing**
+
+A local-first application for preserving architectural project context, decisions and their rationale. Its MVP implements project lifecycle management, decision history, task tracking, context recovery, a read-only AI assistant, data export and backup mechanisms.
+
+**Engineering focus:** persistent context, domain boundaries, traceable decisions, human control, automated checks and end-to-end test infrastructure.
+
+**Status:** functional MVP; real-world human validation pending.
 
 ### [LAB-IA — Independent AI research](projects/lab-ia.md)
 
-**Experimental language models · PyTorch · Scientific data · Evaluation**
+**Python · PyTorch · Transformer experiments · Scientific data curation · Evaluation**
 
-My current research investigates a reusable, locally executed pipeline for domain-specialized language models. I have worked on an initial small Transformer trained from randomly initialized weights, and on scientific source discovery and corpus curation with AI coding assistants. CAPILAR AI is the first specialization; architecture and urbanism are a future research direction.
+Experimental research into reusable pipelines for domain-specialized language models, including a small Transformer trained from randomly initialized weights and scientific corpus curation. The first research domain is hair science.
 
-The initial experiment is a training proof of concept, not a validated professional model. Research priorities include licensing, checkpoint preservation, reproducible training and held-out evaluation.
+**Engineering focus:** reproducibility, data provenance, licensing, checkpoint preservation and evaluation design.
+
+**Status:** training proof of concept; not a validated professional model.
 
 [Read the research overview](projects/lab-ia.md)
 
@@ -34,7 +48,8 @@ What if hair were approached as an architectural design object? An independent i
 
 [Explore the dedicated project page](https://eottonicar.github.io/eottonicar/atelie-capilar.html) · [Technical case study](projects/atelie-capilar.md) · [Visual portfolio on Behance](https://www.behance.net/gallery/259019933/ATELIE-CAPILAR-Architecture-of-Hair)
 
-## 03 / Other selected projects
+
+## 03 / Project index
 
 | [![LINEA](assets/linea.svg)](projects/linea.md) | [![RUPTURE WORLD](assets/rupture-world.svg)](projects/rupture-world.md) |
 | :--- | :--- |
@@ -47,6 +62,7 @@ What if hair were approached as an architectural design object? An independent i
 Project source repositories remain private. These case studies are public summaries, not source releases.
 
 [Visit the interactive portfolio](https://eottonicar.github.io/eottonicar/)
+
 
 ## 04 / Technical focus
 
