@@ -8,7 +8,9 @@
 
 <img src="assets/poster-portal-psy-motion-v2.svg" width="100%" alt="Live Worlds: psychedelic orbital vector poster">
 
-*I build intelligent systems as worlds: with structure, memory, perception and atmosphere.*
+*I explore architecture beyond physical space, designing intelligent systems, digital worlds and new forms of human-machine interaction.*
+
+**Architecture · Artificial Intelligence · Creative Technology**
 
 Brazil · Open to remote AI and software development opportunities
 
@@ -18,6 +20,28 @@ Brazil · Open to remote AI and software development opportunities
 
 ---
 
+## 00 / THE ARCHITECTURE OF INTELLIGENCE
+
+Architecture is the connecting language of my work: structure, relationships, perception, memory and experience.
+
+**[Português](#sobre-mim) · [Featured project: LINEA](projects/linea.md) · [Technical practice](#03--inside-the-lab)**
+
+```mermaid
+flowchart TD
+    A[Architectural thinking] --> N[NEXUS / operational intelligence]
+    A --> L[LINEA / memory]
+    A --> B[LAB-IA / learning]
+    A --> I[ÍRIS / perception]
+    A --> C[Ateliê Capilar / matter and color]
+    A --> R[Rupture World / spatial experience]
+    classDef core fill:#39204f,color:#fff,stroke:#ffae62
+    class A,N core
+```
+
+*Conceptual portfolio map, not a diagram of deployed integrations.*
+
+**NEXUS** is an evolving operational intelligence initiative exploring context continuity, explicit decisions, coordination and review in AI-assisted development. Its implementation and public documentation are still evolving.
+
 ## 01 / LIVE WORLDS
 
 *Five worlds. One independent creative laboratory. A collection of experiments in intelligence, space and perception. [Enter the animated exhibition ↗](https://eottonicar.github.io/eottonicar/live.html)*
@@ -26,7 +50,7 @@ Brazil · Open to remote AI and software development opportunities
 
 [<img src="assets/poster-linea-psy-motion-v2.svg" width="100%" alt="LINEA: psychedelic vector architecture of memory">](projects/linea.md)
 
-**Project continuity intelligence**
+**Featured project · Project continuity intelligence**
 
 A local-first application that preserves architectural project decisions, rationale, context and next steps. The functional MVP includes project lifecycle management, a read-only AI assistant, data export, backups and automated test infrastructure.
 
@@ -150,7 +174,7 @@ Interested in AI applications, agent development, creative technology and softwa
 
 Sou arquiteta e urbanista, formada em 2021, e desenvolvedora independente de soluções com IA. Investigo como o pensamento arquitetônico pode contribuir para a criação de sistemas inteligentes, interfaces e produtos digitais.
 
-Minha pesquisa atual é o [LAB-IA](projects/lab-ia.md), com experimentos de Transformers em PyTorch, curadoria científica e avaliação de modelos especializados. Meus projetos autorais também incluem LINEA, Rupture World, ÍRIS e Ateliê Capilar. Trabalho com desenvolvimento assistido por IA, prototipagem, integração de APIs, gestão de contexto e validação de aplicações. O LAB-IA está em fase experimental, sem validação profissional.
+Meu projeto central é o [LINEA](projects/linea.md), dedicado à continuidade de projetos de arquitetura. Também desenvolvo o Nexus, uma iniciativa de inteligência operacional em evolução. Minha pesquisa experimental inclui o [LAB-IA](projects/lab-ia.md), com experimentos de Transformers em PyTorch, curadoria científica e avaliação de modelos especializados. Meus projetos autorais também incluem LINEA, Rupture World, ÍRIS e Ateliê Capilar. Trabalho com desenvolvimento assistido por IA, prototipagem, integração de APIs, gestão de contexto e validação de aplicações. O LAB-IA está em fase experimental, sem validação profissional.
 
 Estou aberta a oportunidades profissionais e colaborações em inteligência artificial, tecnologia criativa, desenvolvimento de produtos e visualização 3D.
 
