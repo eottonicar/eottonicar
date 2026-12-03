@@ -73,24 +73,19 @@ Architecture · Interiors · Computational design · 3D visualization · Worldbu
 
 *Technologies explored through hands-on projects, not a claim of equal proficiency in every tool.*
 
-## 03 / Inside the lab
+## 03 / INSIDE THE LAB · INTELLIGENCE IN CONSTRUCTION
 
-I work with complementary AI coding assistants, including Claude and Codex, and use GitHub Copilot for independent review. I retain human direction over research questions, requirements, design decisions and acceptance. I participate in terminal-based experiments and use the implementation process to deepen my technical understanding.
+<img src="assets/inside-lab-workflow.svg" width="100%" alt="Six-stage conceptual workflow: human direction, context, implementation, review, validation and continuity">
 
-```mermaid
-flowchart LR
-    A[Human direction] --> B[Requirements and context]
-    B --> C[AI-assisted implementation]
-    C --> D[Independent review]
-    D --> E[Tests and human validation]
-    E --> F[Decision record]
-    F --> B
-```
+My practice combines architectural thinking with AI-assisted software development. Human direction remains responsible for vision, priorities, design decisions and acceptance. Complementary coding assistants support implementation and review.
 
-*Conceptual development workflow, not a production architecture diagram.*
+OTTON Nexus explores the operational principles behind this practice: context continuity, evidence, coordination, governance and reusable learning.
 
-My priorities are explicit decisions, clear responsibilities, reproducible changes and preservation of project context.
+[Explore the OTTON Nexus case study](projects/nexus.md)
 
+*Conceptual development workflow, not a verified production architecture or a claim that every stage is automated.*
+
+**Dentro do laboratório:** direção humana, contexto, implementação, revisão, validação e continuidade. O objetivo é preservar decisões, reduzir retrabalho e construir conhecimento reutilizável.
 
 ## 04 / END CREDITS · BACKGROUND & CONTACT
 
