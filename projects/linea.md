@@ -1,4 +1,4 @@
-[<img src="../assets/poster-linea-psy-motion-v2.svg" width="100%" alt="LINEA — The Architecture of Memory">](https://eottonicar.github.io/eottonicar/live.html#linea)
+[<img src="../assets/linea-spatial-memory.svg" width="100%" alt="LINEA — The Architecture of Memory">](https://eottonicar.github.io/eottonicar/live.html#linea)
 
 [Portal](https://eottonicar.github.io/eottonicar/) · [OTTON Nexus](nexus.md) · [GitHub profile](../README.md)
 
@@ -24,7 +24,7 @@ O projeto já explorou Next.js, TypeScript, SQLite, integração com modelos de 
 
 ## Relação com OTTON Nexus
 
-[<img src="../assets/nexus-operational-atlas.svg" width="100%" alt="Mapa conceitual OTTON Nexus">](nexus.md)
+[Conheça a arquitetura de competências do OTTON Nexus](nexus.md).
 
 O Nexus explora inteligência operacional, coordenação e continuidade no desenvolvimento. O mapa representa a visão conceitual, não uma integração de produção verificada.
 
