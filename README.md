@@ -14,7 +14,7 @@
 
 Brazil · Open to remote AI and software development opportunities
 
-[LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) / [Português](#sobre-mim)
+[ENTER THE PORTAL](https://eottonicar.github.io/eottonicar/) · [ORBITAL ATLAS](https://eottonicar.github.io/eottonicar/live.html) · [LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Português](#sobre-mim)
 
 </div>
 
@@ -24,7 +24,7 @@ Brazil · Open to remote AI and software development opportunities
 
 Architecture is the connecting language of my work: structure, relationships, perception, memory and experience.
 
-**[Português](#sobre-mim) · [Featured project: LINEA](projects/linea.md) · [Technical practice](#03--inside-the-lab)**
+**[Português](#sobre-mim) · [Featured project: LINEA](projects/linea.md) · [Technical practice](#03--inside-the-lab) · [Explore Nexus](https://eottonicar.github.io/eottonicar/live.html#nexus)**
 
 ```mermaid
 flowchart TD
@@ -54,7 +54,7 @@ A local-first application that preserves architectural project decisions, ration
 
 **Status:** MVP; human validation pending.
 
-[Technical case study](projects/linea.md)
+[Technical case study](projects/linea.md) · [Enter LINEA](https://eottonicar.github.io/eottonicar/live.html#linea)
 
 ---
 
@@ -63,6 +63,8 @@ A local-first application that preserves architectural project decisions, ration
 An evolving initiative exploring continuity of context, coordination, explicit decisions and review in AI-assisted development.
 
 **Status:** active development. Public technical documentation is evolving.
+
+[Enter the Nexus orbit](https://eottonicar.github.io/eottonicar/live.html#nexus)
 
 ## 02 / BEHIND THE SCENES · TECHNICAL UNIVERSE
 
