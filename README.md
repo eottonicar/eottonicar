@@ -42,11 +42,11 @@ Architecture is the connecting language of my work: structure, relationships, pe
 
 **Featured project · Project continuity intelligence**
 
-A local-first application that preserves architectural project decisions, rationale, context and next steps. The functional MVP includes project lifecycle management, a read-only AI assistant, data export, backups and automated test infrastructure.
+An evolving AI-assisted architectural project continuity application exploring persistent context, explicit decisions and project-scoped assistance. Current work includes visual and interaction refinement.
 
-`Next.js` · `TypeScript` · `SQLite` · `LLM integration` · `Testing`
+Previously explored: `Next.js` · `TypeScript` · `SQLite` · `LLM integration` · `Testing`
 
-**Status:** MVP; human validation pending.
+**Status:** active development; current deployment and validation pending verification.
 
 [Technical case study](projects/linea.md) · [Enter LINEA](https://eottonicar.github.io/eottonicar/live.html#linea)
 
@@ -58,7 +58,7 @@ An evolving initiative exploring continuity of context, coordination, explicit d
 
 **Status:** active development. Public technical documentation is evolving.
 
-[Enter the Nexus orbit](https://eottonicar.github.io/eottonicar/live.html#nexus)
+[Technical case study](projects/nexus.md) · [Enter the Nexus orbit](https://eottonicar.github.io/eottonicar/live.html#nexus)
 
 ## 02 / BEHIND THE SCENES · TECHNICAL UNIVERSE
 
