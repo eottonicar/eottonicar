@@ -6,7 +6,7 @@
 
 **INDEPENDENT AI DEVELOPER / ARCHITECT / CREATIVE TECHNOLOGIST**
 
-<img src="assets/poster-portal-psy-motion-v2.svg" width="100%" alt="Live Worlds: psychedelic orbital vector poster">
+
 
 *I explore architecture beyond physical space, designing intelligent systems, digital worlds and new forms of human-machine interaction.*
 
@@ -38,7 +38,7 @@ Architecture is the connecting language of my work: structure, relationships, pe
 
 ### SCENE 01 / LINEA — The architecture of memory
 
-[<img src="assets/poster-linea-psy-motion-v2.svg" width="100%" alt="LINEA: psychedelic vector architecture of memory">](projects/linea.md)
+[<img src="assets/linea-spatial-memory.svg" width="100%" alt="LINEA: psychedelic vector architecture of memory">](projects/linea.md)
 
 **Featured project · Project continuity intelligence**
 
