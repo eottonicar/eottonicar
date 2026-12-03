@@ -14,7 +14,7 @@
 
 Brazil · Open to remote AI and software development opportunities
 
-[ENTER THE PORTAL](https://eottonicar.github.io/eottonicar/) · [ORBITAL ATLAS](https://eottonicar.github.io/eottonicar/live.html) · [LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Português](#sobre-mim)
+[ENTER THE PORTAL](https://eottonicar.github.io/eottonicar/) · [ORBITAL ATLAS](https://eottonicar.github.io/eottonicar/live.html) · [LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Behance · Intelligence Meets Imagination](https://www.behance.net/gallery/259427995/Intelligence-Meets-Imagination-OTTON-Nexus-LINEA?platform=direct) · [Português](#sobre-mim)
 
 </div>
 
@@ -31,6 +31,8 @@ Architecture is the connecting language of my work: structure, relationships, pe
 *Mapa conceitual de pesquisa em evolução, baseado na arquitetura de competências do OTTON Nexus. Não representa integrações implantadas ou resultados validados.*
 
 **OTTON Nexus** is an evolving operational intelligence initiative exploring context continuity, explicit decisions, coordination and review in AI-assisted development. Its implementation and public documentation are still evolving.
+
+**Visual portfolio:** [Behance · Intelligence Meets Imagination](https://www.behance.net/gallery/259427995/Intelligence-Meets-Imagination-OTTON-Nexus-LINEA?platform=direct)
 
 ## 01 / ACTIVE PROJECTS
 
