@@ -1,4 +1,4 @@
-[<img src="../assets/nexus-operational-atlas.svg" width="100%" alt="OTTON Nexus — arquitetura operacional">](https://eottonicar.github.io/eottonicar/live.html#nexus)
+[<img src="../assets/nexus-neural-field.svg" width="100%" alt="OTTON Nexus — arquitetura operacional">](https://eottonicar.github.io/eottonicar/live.html#nexus)
 
 [Portal](https://eottonicar.github.io/eottonicar/) · [LINEA](linea.md) · [GitHub profile](../README.md)
 
