@@ -1,34 +1,39 @@
-![LINEA](../assets/linea.svg)
+[<img src="../assets/poster-linea-psy-motion-v2.svg" width="100%" alt="LINEA — The Architecture of Memory">](https://eottonicar.github.io/eottonicar/live.html#linea)
 
-[← Portfolio index](../README.md)
+[Portal](https://eottonicar.github.io/eottonicar/) · [OTTON Nexus](nexus.md) · [GitHub profile](../README.md)
 
-# LINEA / Intelligence of continuity
+# LINEA / The Architecture of Memory
 
-**Stage:** In development · **Role:** Independent creator and AI-assisted developer / design researcher
+**Projeto ativo · Desenvolvimento independente · Arquitetura + IA**
 
-## Problem
-Long-running design projects accumulate decisions, revisions and context. A conventional chat history is not always enough to distinguish current decisions from superseded ones.
+## O desafio
 
-## Approach
-A project-oriented assistant with scoped conversations, persistent context and a decision history that makes changes explicit.
+Projetos de arquitetura acumulam decisões, revisões e informações. Como preservar a continuidade sem confundir decisões vigentes com versões superadas?
 
-## My contribution
-Product concept, requirements, interaction design, context rules and validation in an AI-assisted development workflow.
+## A proposta
 
-## Conceptual flow
-```mermaid
-flowchart LR
-    A["Project context"] --> B["Contextual assistant"] --> C["Decision record"] --> D["Review / revision"]
-```
+LINEA explora assistência contextualizada por projeto, memória persistente, histórico de decisões e retomada de trabalho. A direção arquitetônica e a validação permanecem humanas.
 
-This is a conceptual illustration, not a verified production architecture.
+## Desenvolvimento atual
 
-## Evidence and scope
-The project has explored SQLite persistence, LLM integration, decision records and end-to-end testing. No production scale, commercial performance or verified test count is claimed here.
+- Refinamento da experiência visual e da interface.
+- Evolução da continuidade de contexto e dos registros de decisão.
+- Desenvolvimento assistido por IA, revisão e validação.
 
-## Next public milestone
-Public walkthrough using fictional project data; independently reproducible tests for context boundaries and decision lifecycle.
+O projeto já explorou Next.js, TypeScript, SQLite, integração com modelos de linguagem e testes automatizados. A configuração atual de implantação e os resultados de validação não são afirmados neste estudo sem evidência atualizada.
 
-## Resumo em português
-Assistência contextualizada, memória persistente e histórico de decisões. Este estudo apresenta a proposta e a contribuição autoral; não inclui código privado, dados pessoais ou métricas não verificadas.
+## Relação com OTTON Nexus
 
+[<img src="../assets/nexus-operational-atlas.svg" width="100%" alt="Mapa conceitual OTTON Nexus">](nexus.md)
+
+O Nexus explora inteligência operacional, coordenação e continuidade no desenvolvimento. O mapa representa a visão conceitual, não uma integração de produção verificada.
+
+## Autoria
+
+Eloísa Ottonicar — arquiteta e urbanista, criadora do produto e responsável pela direção conceitual, requisitos, experiência e validação humana.
+
+## English summary
+
+LINEA explores AI-assisted architectural project continuity through scoped context, persistent records and explicit decisions. Active development; current deployment and validation claims require updated evidence.
+
+[Explore the orbital atlas](https://eottonicar.github.io/eottonicar/live.html#linea)
