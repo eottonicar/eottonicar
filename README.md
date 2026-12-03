@@ -26,15 +26,9 @@ Architecture is the connecting language of my work: structure, relationships, pe
 
 **[Português](#sobre-mim) · [Featured project: LINEA](projects/linea.md) · [Technical practice](#03--inside-the-lab) · [Explore Nexus](https://eottonicar.github.io/eottonicar/live.html#nexus)**
 
-```mermaid
-flowchart TD
-    A[Architectural thinking] --> N[OTTON Nexus / operational intelligence]
-    A --> L[LINEA / project continuity]
-    classDef core fill:#39204f,color:#fff,stroke:#ffae62
-    class A,N,L core
-```
+[<img src="assets/nexus-operational-atlas.svg" width="100%" alt="OTTON Nexus: direção humana, Chronos, Mnemos, Prisma, Veritas, Synapse, Sentinel, LINEA e recuperação progressiva de contexto">](https://eottonicar.github.io/eottonicar/live.html#nexus)
 
-*Conceptual portfolio map, not a diagram of deployed integrations.*
+*Mapa conceitual de pesquisa em evolução, baseado na arquitetura de competências do OTTON Nexus. Não representa integrações implantadas ou resultados validados.*
 
 **OTTON Nexus** is an evolving operational intelligence initiative exploring context continuity, explicit decisions, coordination and review in AI-assisted development. Its implementation and public documentation are still evolving.
 
