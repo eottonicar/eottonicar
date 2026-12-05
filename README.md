@@ -14,7 +14,7 @@
 
 Brazil · Open to remote AI and software development opportunities
 
-[ENTER THE PORTAL](https://eottonicar.github.io/eottonicar/) · [ORBITAL ATLAS](https://eottonicar.github.io/eottonicar/live.html) · [LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Behance · Intelligence Meets Imagination](https://www.behance.net/gallery/259427995/Intelligence-Meets-Imagination-OTTON-Nexus-LINEA?platform=direct) · [Português](#sobre-mim)
+[OFFICIAL WEBSITE](https://arqeloisaottonicar.com.br/) · [TRY NEXUS](https://otton-nexus.pages.dev/) · [ENTER THE PORTAL](https://eottonicar.github.io/eottonicar/) · [ORBITAL ATLAS](https://eottonicar.github.io/eottonicar/live.html) · [LinkedIn](https://www.linkedin.com/in/arqeloisaottonicar/) · [Behance · Intelligence Meets Imagination](https://www.behance.net/gallery/259427995/Intelligence-Meets-Imagination-OTTON-Nexus-LINEA?platform=direct) · [Português](#sobre-mim)
 
 </div>
 
@@ -30,13 +30,15 @@ Architecture is the connecting language of my work: structure, relationships, pe
 
 *Mapa conceitual de pesquisa em evolução, baseado na arquitetura de competências do OTTON Nexus. Não representa integrações implantadas ou resultados validados.*
 
-**OTTON Nexus** is an evolving operational intelligence initiative exploring context continuity, explicit decisions, coordination and review in AI-assisted development. Its implementation and public documentation are still evolving.
+**OTTON NEXUS Business** is my commercial practice for tailored AI systems, operational memory, context engineering and workflow automation. **NEXUS Core** remains an independent research initiative exploring context continuity, decisions, coordination and review.
+
+[Explore the public synthetic demo](https://otton-nexus.pages.dev/) · [Discuss a custom solution](https://arqeloisaottonicar.com.br/)
 
 **Visual portfolio:** [Behance · Intelligence Meets Imagination](https://www.behance.net/gallery/259427995/Intelligence-Meets-Imagination-OTTON-Nexus-LINEA?platform=direct)
 
 ## 01 / ACTIVE PROJECTS
 
-*Two active projects. One architectural vision.*
+*Independent products and research. One architectural vision.*
 
 ### SCENE 01 / LINEA — The architecture of memory
 
@@ -48,17 +50,25 @@ An evolving AI-assisted architectural project continuity application exploring p
 
 Previously explored: `Next.js` · `TypeScript` · `SQLite` · `LLM integration` · `Testing`
 
-**Status:** active development; current deployment and validation pending verification.
+**Status:** functional MVP reported in the project documentation; human validation and production readiness remain pending. The official website features a visual interface gallery.
 
-[Technical case study](projects/linea.md) · [Enter LINEA](https://eottonicar.github.io/eottonicar/live.html#linea)
+[Explore the interface gallery](https://arqeloisaottonicar.com.br/#linea) · [Technical case study](projects/linea.md)
 
 ---
 
-### SCENE 02 / OTTON Nexus — Operational intelligence
+### SCENE 02 / OTTON NEXUS Business — Your business. Your intelligence.
 
-An evolving initiative exploring continuity of context, coordination, explicit decisions and review in AI-assisted development.
+Custom AI solutions for entrepreneurs, professionals and businesses: operational memory, context engineering, workflow automation and tailored intelligent applications. Engagements begin with diagnosis and a scoped proposal, not a generic SaaS subscription.
 
-**Status:** active development. Public technical documentation is evolving.
+**Status:** public synthetic demonstration released. Commercial diagnosis and proposals available; real-data deployments and remote production are not yet approved.
+
+**[EXPERIENCE NEXUS LIVE](https://otton-nexus.pages.dev/)** · [Request a commercial conversation](https://arqeloisaottonicar.com.br/)
+
+*Interactive demonstration with fictional data, not a production system. Do not enter real business or personal information.*
+
+### SCENE 03 / NEXUS Core — Operational intelligence research
+
+Independent research into context continuity, explicit decisions, coordination and evidence-based review in AI-assisted development.
 
 [Technical case study](projects/nexus.md) · [Enter the Nexus orbit](https://eottonicar.github.io/eottonicar/live.html#nexus)
 
@@ -103,7 +113,11 @@ Interested in AI applications, agent development, creative technology and softwa
 
 Sou arquiteta e urbanista, formada em 2021, e desenvolvedora independente de soluções com IA. Investigo como o pensamento arquitetônico pode contribuir para a criação de sistemas inteligentes, interfaces e produtos digitais.
 
-Meus projetos ativos são o [LINEA](projects/linea.md), dedicado à continuidade de projetos de arquitetura, e o OTTON Nexus, uma iniciativa de inteligência operacional em desenvolvimento. Trabalho com desenvolvimento assistido por IA, prototipagem, integração de APIs, gestão de contexto e validação de aplicações.
+Desenvolvo o **OTTON NEXUS Business**, frente comercial de soluções personalizadas de IA, memória operacional, engenharia de contexto e automação. A [demonstração pública interativa](https://otton-nexus.pages.dev/) utiliza dados fictícios e não é um sistema de produção.
+
+O **LÍNEA** é um produto independente dedicado à continuidade de projetos de arquitetura, com interfaces apresentadas na [galeria do site oficial](https://arqeloisaottonicar.com.br/#linea). O NEXUS Core permanece uma frente independente de pesquisa. Trabalho com desenvolvimento assistido por IA, prototipagem, integração de APIs, gestão de contexto e validação de aplicações.
+
+**[Conheça meu trabalho e solicite um diagnóstico comercial](https://arqeloisaottonicar.com.br/)**
 
 Estou aberta a oportunidades profissionais e colaborações em inteligência artificial, tecnologia criativa, desenvolvimento de produtos e visualização 3D.
 
