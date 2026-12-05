@@ -1,6 +1,6 @@
 [<img src="../assets/linea-spatial-memory.svg" width="100%" alt="LINEA — The Architecture of Memory">](https://eottonicar.github.io/eottonicar/live.html#linea)
 
-[Portal](https://eottonicar.github.io/eottonicar/) · [OTTON Nexus](nexus.md) · [GitHub profile](../README.md)
+[Portal](https://eottonicar.github.io/eottonicar/) · [OTTON Nexus](nexus.md) · [NEXUS Business — demo sintética](https://otton-nexus.pages.dev/) · [GitHub profile](../README.md)
 
 # LINEA / The Architecture of Memory
 

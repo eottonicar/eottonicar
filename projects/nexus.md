@@ -1,12 +1,20 @@
 [<img src="../assets/nexus-neural-field.svg" width="100%" alt="OTTON Nexus — arquitetura operacional">](https://eottonicar.github.io/eottonicar/live.html#nexus)
 
-[Portal](https://eottonicar.github.io/eottonicar/) · [LINEA](linea.md) · [GitHub profile](../README.md)
+[Portal](https://eottonicar.github.io/eottonicar/) · [LINEA](linea.md) · [NEXUS Business — demo sintética](https://otton-nexus.pages.dev/) · [GitHub profile](../README.md)
 
 # OTTON Nexus / The Architecture of Intelligence
 
 **Pesquisa em evolução · Inteligência operacional · Direção humana**
 
-O Nexus investiga como preservar continuidade, coerência e colaboração entre agentes de IA em projetos complexos.
+OTTON NEXUS é um ecossistema autoral em evolução, criado por Eloísa Ottonicar, que investiga como preservar continuidade, coerência e colaboração entre agentes de IA em projetos complexos.
+
+## Frentes independentes
+
+- **NEXUS Core:** pesquisa em memória operacional, engenharia de contexto e continuidade.
+- **NEXUS Business:** diagnóstico e soluções personalizadas para processos empresariais. [Explore a demonstração sintética pública](https://otton-nexus.pages.dev/), que não é um ambiente para dados reais.
+- **[LÍNEA](linea.md):** projeto autoral de inteligência contextual para arquitetura.
+
+As frentes compartilham uma visão de continuidade, não uma integração de produção comprovada.
 
 ## Arquitetura conceitual de competências
 
