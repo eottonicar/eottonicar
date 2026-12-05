@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="assets/banner-neural-portal-v5.svg" width="100%" alt="Eloísa Ottonicar | Architect of Intelligent Systems">
+<img src="assets/otton-editorial-cover.svg" width="100%" alt="Eloísa Ottonicar | Architect of Intelligent Systems">
 
-# ELOÍSA OTTONICAR
-
-**ARCHITECT · INDEPENDENT AI DEVELOPER · CREATIVE TECHNOLOGIST**
-
-*Intelligence meets imagination.*
+**Architect · Independent AI developer · Creative technologist**
 
 I design intelligent systems through the lens of architecture: structure, memory, relationships and experience.
 
@@ -20,11 +16,7 @@ Brazil · Available for custom AI projects and remote opportunities
 
 ---
 
-## 01 / OTTON NEXUS BUSINESS
-
-[<img src="assets/nexus-neural-field.svg" width="100%" alt="Animated conceptual neural field | OTTON NEXUS Business">](https://otton-nexus.pages.dev/)
-
-### Your business. Your intelligence.
+[<img src="assets/otton-editorial-business.svg" width="100%" alt="Animated conceptual neural field | OTTON NEXUS Business">](https://otton-nexus.pages.dev/)
 
 Custom AI solutions designed around how a business actually works, rather than forcing it into a generic platform.
 
@@ -44,11 +36,7 @@ Custom AI solutions designed around how a business actually works, rather than f
 
 ---
 
-## 02 / LÍNEA
-
-[<img src="assets/linea-spatial-memory.svg" width="100%" alt="Animated conceptual artwork | LÍNEA, the architecture of memory">](https://arqeloisaottonicar.com.br/#linea)
-
-### The architecture of memory
+[<img src="assets/otton-editorial-linea.svg" width="100%" alt="Animated conceptual artwork | LÍNEA, the architecture of memory">](https://arqeloisaottonicar.com.br/#linea)
 
 An independent architectural project continuity application exploring how decisions, reasoning and context can survive interruptions, revisions and long project lifecycles.
 
@@ -62,9 +50,7 @@ An independent architectural project continuity application exploring how decisi
 
 ---
 
-## 03 / NEXUS CORE
-
-[<img src="assets/nexus-operational-atlas.svg" width="100%" alt="Animated conceptual atlas of NEXUS research competencies">](https://eottonicar.github.io/eottonicar/live.html#nexus)
+[<img src="assets/otton-editorial-core.svg" width="100%" alt="Animated conceptual atlas of NEXUS research competencies">](https://eottonicar.github.io/eottonicar/live.html#nexus)
 
 Independent research into operational intelligence: context continuity, explicit decisions, evidence, coordination and human governance.
 
@@ -76,9 +62,7 @@ Independent research into operational intelligence: context continuity, explicit
 
 ---
 
-## 04 / THE TECHNICAL STUDIO
-
-<img src="assets/inside-lab-workflow.svg" width="100%" alt="Conceptual workflow from human direction through context, implementation, review, validation and continuity">
+<img src="assets/otton-editorial-studio.svg" width="100%" alt="The technical studio | Design, software, AI and validation">
 
 | Practice | Tools and areas explored |
 | :--- | :--- |
@@ -93,7 +77,7 @@ My work combines architectural reasoning with AI-assisted software development. 
 
 ---
 
-## 05 / DIGITAL EXHIBITION
+## Digital exhibition
 
 | Experience | Explore |
 | :--- | :--- |
